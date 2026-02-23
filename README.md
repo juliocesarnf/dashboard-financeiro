@@ -115,4 +115,4 @@ npm run preview
 
 Julio Cesar Martins de Souza - julio2001nf@gmail.com
 
-Link do Projeto: https://github.com/juliocesarnf/deashboard-financeiro
+Link do Projeto: https://github.com/juliocesarnf/dashboard-financeiro
