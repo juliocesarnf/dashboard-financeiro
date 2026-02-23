@@ -1,4 +1,4 @@
-# Deashboard Financeiro App
+# Dashboard Financeiro App
 
 Aplicação web para controle de finanças pessoais desenvolvida com **React + TypeScript**, permitindo registrar receitas e despesas, visualizar saldo, filtrar transações e exportar dados em **CSV** e **PDF**.
 
@@ -24,8 +24,6 @@ Este projeto foi construído com foco em:
 - Context API
 - Hooks customizados
 - TailwindCSS
-
----
 
 ## 📂 Estrutura do Projeto
 
@@ -59,10 +57,11 @@ src/
 
 ## Como Executar
 
-### 1️⃣ Clonar o repositório
+### 1️⃣ Clonar o repositório e acessar
 
 ```bash
-git clone <url-do-repositorio>
+git clone https://github.com/juliocesarnf/dashboard-financeiro.git
+cd dashboard-financeiro
 ```
 
 ### 2️⃣ Instalar dependências
@@ -84,8 +83,6 @@ http://localhost:5173
 ```
  ou outra porta que rode o projeto.
 
----
-
 ## Scripts Disponíveis
 
 ```bash
@@ -106,8 +103,6 @@ npm run preview
 | Exportação CSV | ✅ |
 | Exportação PDF | ✅ |
 | Responsividade | ✅ |
-
----
 
 ## Melhorias Futuras
 
